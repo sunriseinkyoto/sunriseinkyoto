@@ -12,6 +12,10 @@ FUTURE: If It Compiles, It Stays.
 ```
 
 <table>
+<tr>
+<td valign="top" width="55%">
+
+<table>
 <thead>
 <tr><th align="left">Category</th><th align="left">Tools</th></tr>
 </thead>
@@ -22,6 +26,13 @@ FUTURE: If It Compiles, It Stays.
 <tr><td><strong>Editors</strong></td><td><code>VSCode</code></td></tr>
 <tr><td><strong>VCS</strong></td><td><code>Git</code></td></tr>
 </tbody>
+</table>
+
+</td>
+<td valign="middle" width="45%" align="center">
+<img src="./assets/side-feelgood.gif" width="100%" alt="pixel art" />
+</td>
+</tr>
 </table>
 
 <p align="center">
