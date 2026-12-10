@@ -1,4 +1,4 @@
-<img width="100%" alt="banner" src="./assets/banner-kosho.gif" />
+<img width="100%" alt="banner" src="./assets/banner-lofi.gif" />
 
 ```rust
 sunriseinkyoto@nightosphere
